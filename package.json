@@ -1,0 +1,17 @@
+{
+  "name": "sqs-dlq-rescuer",
+  "version": "1.0.0",
+  "description": "Move messages from an AWS SQS dead-letter queue (DLQ) back to the main queue",
+  "main": "src/rescuer.js",
+  "scripts": {
+    "rescuer": "node src/rescuer.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@aws-sdk/client-sqs": "^3.700.0",
+    "dotenv": "^16.4.5"
+  }
+}
